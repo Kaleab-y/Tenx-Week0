@@ -1,0 +1,21 @@
+# Secrets & environment
+.env
+.env.local
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep outputs/ and runs.jsonl tracked for inspection as requested by the brief,
+# except large temporary intermediate render files
+outputs/tmp/
